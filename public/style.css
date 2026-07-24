@@ -1,0 +1,187 @@
+/* ---------- Base page setup ---------- */
+body {
+    font-family: 'Segoe UI', Arial, sans-serif;
+    background: linear-gradient(135deg, #4338ca 0%, #7c3aed 50%, #db2777 100%);
+    margin: 0;
+    padding: 40px 20px;
+    min-height: 100vh;
+    box-sizing: border-box;
+}
+
+.container {
+    width: 60%;
+    max-width: 700px;
+    margin: auto;
+    min-height: 60vh;
+    text-align: center;
+    background: #ffffff;
+    padding: 36px;
+    border-radius: 20px;
+    box-shadow: 0px 20px 50px rgba(76, 29, 149, 0.35);
+}
+
+/* ---------- Headings ---------- */
+h1 {
+    background: linear-gradient(90deg, #4338ca, #db2777);
+    -webkit-background-clip: text;
+    background-clip: text;
+    color: transparent;
+    font-size: 2.1em;
+    font-weight: 800;
+    margin-bottom: 4px;
+    letter-spacing: -0.5px;
+}
+
+h2 {
+    color: #333;
+    font-size: 1.25em;
+    margin-top: 24px;
+    border-bottom: 2px solid #f0edfa;
+    padding-bottom: 8px;
+}
+
+/* ---------- Buttons ---------- */
+button {
+    background: linear-gradient(135deg, #4338ca, #7c3aed);
+    color: white;
+    border: none;
+    padding: 11px 20px;
+    margin: 6px 4px;
+    border-radius: 10px;
+    cursor: pointer;
+    font-size: 0.95em;
+    font-weight: 600;
+    box-shadow: 0 4px 12px rgba(67, 56, 202, 0.25);
+    transition: transform 0.15s ease, box-shadow 0.2s ease;
+}
+
+button:hover {
+    transform: translateY(-2px);
+    box-shadow: 0 6px 18px rgba(67, 56, 202, 0.35);
+}
+
+button:active {
+    transform: translateY(0px);
+}
+
+/* Give the top nav buttons a distinct pill / tab feel */
+.container > button {
+    background: #f0edfa;
+    color: #4338ca;
+    box-shadow: none;
+    border-radius: 999px;
+    padding: 10px 20px;
+}
+
+.container > button:hover {
+    background: linear-gradient(135deg, #4338ca, #7c3aed);
+    color: white;
+}
+
+/* ---------- Inputs ---------- */
+input {
+    padding: 10px 12px;
+    margin: 4px;
+    border: 1px solid #d1d9e6;
+    border-radius: 8px;
+    width: 240px;
+    text-align: center;
+    font-size: 0.95em;
+    outline: none;
+    transition: border 0.2s ease;
+}
+
+/* Inside a tab, make each input take its own full-width row
+   so inputs stack on top, and buttons naturally wrap below them */
+.tab input {
+    flex-basis: 100%;
+    max-width: 300px;
+    margin-left: auto;
+    margin-right: auto;
+}
+
+input:focus {
+    border: 1px solid #2563eb;
+    box-shadow: 0 0 0 3px rgba(37, 99, 235, 0.15);
+}
+
+/* ---------- Tab sections ---------- */
+.tab {
+    animation: fadeIn 0.25s ease;
+    display: flex;
+    flex-wrap: wrap;
+    justify-content: center;
+    align-items: center;
+    gap: 8px;
+}
+
+.tab h2 {
+    width: 100%;
+}
+
+.tab table {
+    width: 100%;
+}
+
+.hidden {
+    display: none;
+}
+
+@keyframes fadeIn {
+    from { opacity: 0; transform: translateY(4px); }
+    to { opacity: 1; transform: translateY(0); }
+}
+
+/* ---------- QR code container ---------- */
+#qrContainer {
+    margin-top: 16px;
+    display: flex;
+    justify-content: center;
+}
+
+#reader {
+    margin: 16px auto 0;
+    border-radius: 8px;
+    overflow: hidden;
+}
+
+#scanResult {
+    font-weight: 600;
+    color: #1b263b;
+    margin-top: 10px;
+}
+
+/* ---------- Table ---------- */
+table {
+    width: 100%;
+    border-collapse: collapse;
+    margin-top: 16px;
+    border-radius: 8px;
+    overflow: hidden;
+}
+
+th, td {
+    padding: 12px;
+    border: 1px solid #e5e9f0;
+    text-align: center;
+}
+
+th {
+    background: linear-gradient(135deg, #4338ca, #7c3aed);
+    color: white;
+    font-weight: 600;
+    letter-spacing: 0.3px;
+}
+
+tr:nth-child(even) {
+    background: #faf9ff;
+}
+
+tr:hover {
+    background: #f0edfa;
+}
+
+/* ---------- Search box ---------- */
+#search {
+    margin-bottom: 10px;
+}
